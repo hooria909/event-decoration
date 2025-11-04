@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Event Decor</title>
+    <link rel="shortcut icon" href="/logo1.png" type="image/x-icon">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-database.js"></script>
+
+</head>
+
+<body>
+    <!-- navbar start -->
+    <div class="nav-main">
+        <div class="nav-container">
+            <h1>Event<span style="color: #404fa3;">Decor</span></h1>
+            <ul class="nav-links">
+                <li><a class="home-nav" href="/index.html">Home</a></li>
+                <li><a class="service-nav" href="/service/service.html">Services & Packages</a></li>
+                <li><a class="gallery-nav" href="/gallery/gallery.html">Gallery</a></li>
+                <li><a class="contact-nav" href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- navbar end -->
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <h1 class="contact-title">Get in Touch</h1>
+            <p class="contact-subtitle">We’d love to help you make your next event unforgettable!</p>
+
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="number" id="phone" placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="event">Event Type</label>
+                    <select id="event" required>
+                        <option selected disabled value="">Select Event Type</option>
+                        <option>Wedding</option>
+                        <option>Corporate Event</option>
+                        <option>Birthday Party</option>
+                        <option>Theme Party</option>
+                        <option>Concert</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Write your message..." required></textarea>
+                </div>
+
+                <button type="button" onclick="submitForm()" class="submit-btn">Submit Form</button>
+            </form>
+            <div class="contact-info">
+                <p><strong>📞 Phone:</strong> +92 310 2272631</p>
+                <p><strong>📧 Email:</strong> eventdecor@gmail.com</p>
+                <p><strong>📍 Address:</strong> Karachi, Pakistan</p>
+            </div>
+
+        </div>
+    </section>
+
+
+   <!-- client start -->
+
+    <section class="testimonials" id="testimonials">
+        <h2>What Our Clients Say 💬</h2>
+        <p class="sub-text">Our happy clients share their unforgettable experiences</p>
+
+        <div class="testimonial-container">
+            <div class="testimonial">
+                <p>“EventDecor made my wedding look like a fairytale. Every flower and light was perfect!”</p>
+                <h4>- Ayesha Khan</h4>
+                <span>Wedding Client 💍</span>
+            </div>
+
+            <div class="testimonial">
+                <p>“Professional and creative! They handled everything smoothly. Highly recommend!”</p>
+                <h4>- Ali Raza</h4>
+                <span>Birthday Party 🎉</span>
+            </div>
+
+            <div class="testimonial">
+                <p>“Our corporate gala looked incredible — elegant, clean, and beautifully set up.”</p>
+                <h4>- Zara Sheikh</h4>
+                <span>Corporate Event 🏢</span>
+            </div>
+
+            <div class="testimonial">
+                <p>“They transformed our engagement into a dream setup. The props and lighting were magical!”</p>
+                <h4>- Hassan Ahmed</h4>
+                <span>Engagement 💞</span>
+            </div>
+
+            <div class="testimonial">
+                <p>“Amazing work! The team was very cooperative and made everything beyond expectations.”</p>
+                <h4>- Fatima Noor</h4>
+                <span>Concert 🎶</span>
+            </div>
+
+            <div class="testimonial">
+                <p>“Affordable yet luxurious! The setup looked straight out of Pinterest.”</p>
+                <h4>- Bilal Saeed</h4>
+                <span>Birthday 🎂</span>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- client end -->
+
+
+
+
+     <!-- choose us section -->
+
+    <section class="why-us">
+        <h2>Why Choose Us?</h2>
+        <div class="why-container">
+            <div>
+                <h3> Creative Designs</h3>
+                <p>We turn your imagination into reality with beautiful concepts.</p>
+            </div>
+            <div>
+                <h3> Professional Team</h3>
+                <p>Experienced planners ensuring perfection in every detail.</p>
+            </div>
+            <div>
+                <h3> Affordable Packages</h3>
+                <p>We offer flexible pricing without compromising on quality.</p>
+            </div>
+            <div>
+                <h3>⏱ On-Time Delivery</h3>
+                <p>Always punctual — your event setup will be ready right on time!</p>
+            </div>
+        </div>
+    </section>
+  
+    <!-- choose us section end -->
+
+
+        <!-- footer section start -->
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="/logo1.png" alt="Event Decor Logo">
+                <p>Making your events elegant, memorable, and beautifully designed.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/service/service.html">Services</a></li>
+                    <li><a href="/gallery/gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Info</h3>
+                <p>📍 Karachi, Pakistan</p>
+                <p>📞 +92 310 2272631</p>
+                <p>📧 eventdecor@gmail.com</p>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/032272631" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 EventDecor | All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>
+
+</html>
